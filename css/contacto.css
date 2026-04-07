@@ -1,0 +1,275 @@
+/* TÉCNICA USADA: ii) CSS Multicol */
+
+.layout-columnas {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  column-count: 2;
+  column-gap: 4rem;
+  text-align: left;
+}
+
+.layout-columnas > section {
+  break-inside: avoid; /* Evita que este bloque se parta entre columnas al usar multicol */
+  margin-bottom: 2rem;
+}
+
+/* BLOQUE VISUAL E INFORMACION DE CONTACTO */
+.logo-contacto {
+  height: 300px;
+  margin: 0 0 1.5rem;
+  overflow: hidden;
+  border-radius: 12px;
+  background-color: var(--color-grafito);
+}
+
+.logo-contacto img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* La imagen llena el bloque completo aunque haya que recortarla */
+  object-position: center; /* Si se recorta, prioriza mostrar la zona central */
+}
+
+.layout-columnas h2 {
+  margin-bottom: 1.5rem;
+  text-align: left;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-cafe-oscuro);
+}
+
+.detalles-contacto h3 {
+  margin: 1.2rem 0 0.2rem;
+  text-align: left;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-bronce-dorado);
+}
+
+.detalles-contacto h3:first-child {
+  margin-top: 0;
+}
+
+.detalles-contacto :is(address, p) {
+  max-width: none;
+  margin: 0;
+  text-align: left;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  font-style: normal;
+  color: var(--color-gris);
+}
+
+.detalles-contacto a {
+  color: inherit;
+  transition: color var(--transicion);
+}
+
+.detalles-contacto a:hover {
+  color: var(--color-bronce-dorado);
+}
+
+/* FORMULARIO DE CONTACTO */
+.contenedor-formulario {
+  padding: 2.5rem;
+  border: 2px solid var(--color-cafe-oscuro);
+  border-radius: 15px;
+  background-color: var(--color-blanco);
+}
+
+.contenedor-formulario h2 {
+  margin-bottom: 2rem;
+}
+
+.contenedor-formulario form > p {
+  width: 100%;
+  max-width: none;
+  margin: 0 0 1.5rem;
+}
+
+.contenedor-formulario label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-bronce-dorado);
+}
+
+.contenedor-formulario :is(input, textarea) {
+  width: 100%;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid var(--color-cafe-oscuro);
+  border-radius: 30px;
+  outline: none;
+  background-color: var(--color-blanco);
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.95rem;
+  color: var(--color-cafe-oscuro);
+}
+
+.contenedor-formulario textarea {
+  min-height: 120px;
+  border-radius: 15px;
+  resize: none;
+}
+
+.contenedor-formulario :is(input, textarea):focus {
+  border-color: var(--color-bronce-dorado);
+  box-shadow: 0 0 0 2px rgba(196, 163, 90, 0.2);
+}
+
+.contenedor-formulario :is(input, textarea).is-error {
+  border-color: #a64545;
+  box-shadow: 0 0 0 2px rgba(166, 69, 69, 0.16);
+}
+
+.contenedor-formulario :is(input, textarea).is-success {
+  border-color: #2f6b4f;
+  box-shadow: 0 0 0 2px rgba(47, 107, 79, 0.14);
+}
+
+.mensaje-campo {
+  display: block;
+  max-width: none;
+  min-height: 1.25rem;
+  margin-top: 0.45rem;
+  font-size: 0.84rem;
+  line-height: 1.4;
+}
+
+.mensaje-campo.estado-error {
+  color: #a64545;
+}
+
+.mensaje-campo.estado-exito {
+  color: #2f6b4f;
+}
+
+/* MENSAJES DE ESTADO */
+.mensaje-exito-formulario {
+  max-width: none;
+  margin: 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(47, 107, 79, 0.24);
+  border-radius: 10px;
+  background-color: rgba(47, 107, 79, 0.08);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #2f6b4f;
+}
+
+.contenedor-formulario .boton {
+  width: 100%;
+  margin: 1rem 0 0;
+  padding: 1rem;
+  border-radius: 8px;
+}
+
+/* AJUSTES RESPONSIVE */
+/* TABLET GRANDE: HASTA 1024PX */
+@media (max-width: 1024px) {
+  .layout-columnas {
+    column-gap: 2rem;
+  }
+
+  .logo-contacto {
+    height: 250px;
+  }
+
+  .contenedor-formulario {
+    padding: 2rem;
+  }
+}
+
+/* TABLET PEQUENA Y MOVIL GRANDE: HASTA 900PX */
+@media (max-width: 900px) {
+  .layout-columnas {
+    column-count: 1;
+  }
+
+  .layout-columnas > section {
+    margin-bottom: 1.5rem;
+  }
+
+  .logo-contacto {
+    height: 220px;
+    margin-bottom: 1rem;
+  }
+
+  .layout-columnas h2 {
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+  }
+
+  .detalles-contacto h3 {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+  }
+
+  .detalles-contacto :is(address, p) {
+    font-size: 0.92rem;
+  }
+
+  .contenedor-formulario {
+    padding: 1.5rem 1.2rem;
+  }
+
+  .contenedor-formulario h2 {
+    margin-bottom: 1.2rem;
+  }
+
+  .contenedor-formulario form > p {
+    margin-bottom: 1.1rem;
+  }
+
+  .contenedor-formulario :is(input, textarea) {
+    padding: 0.75rem 1rem;
+    font-size: 0.92rem;
+  }
+
+  .contenedor-formulario textarea {
+    min-height: 110px;
+  }
+
+  .contenedor-formulario .boton {
+    padding: 0.9rem;
+  }
+}
+
+/* TABLET Y MOVIL: HASTA 768PX */
+@media (max-width: 768px) {
+  .logo-contacto {
+    height: 210px;
+  }
+
+  .contenedor-formulario {
+    padding: 1.35rem 1.1rem;
+  }
+}
+
+/* MOVIL PEQUENO: HASTA 480PX */
+@media (max-width: 480px) {
+  .logo-contacto {
+    height: 190px;
+  }
+
+  .layout-columnas h2 {
+    font-size: 1.35rem;
+  }
+
+  .contenedor-formulario {
+    padding: 1.2rem 1rem;
+    border-width: 1px;
+    border-radius: 12px;
+  }
+
+  .contenedor-formulario label {
+    font-size: 0.84rem;
+  }
+
+  .contenedor-formulario :is(input, textarea) {
+    border-radius: 14px;
+    font-size: 0.9rem;
+  }
+}

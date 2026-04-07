@@ -1,0 +1,229 @@
+/* TÉCNICA USADA: i) Flexible Grids con float */
+
+.seccion > ul {
+  width: 100%;
+  list-style: none;
+  padding: 0;
+  margin: 2.5rem auto 0;
+  max-width: 1100px;
+}
+
+.seccion > ul::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.seccion > ul > .tarjeta {
+  float: left;
+  width: calc(33.333% - 1.5rem);
+  margin: 0.75rem;
+  height: 550px;
+}
+
+/* En el catálogo las imágenes ya están dentro de figure; ajustamos por coherencia visual */
+.seccion > ul > .tarjeta .tarjeta-media {
+  border-bottom: 2px solid var(--color-cafe-oscuro);
+}
+
+.seccion > ul > .tarjeta .tarjeta-etiqueta {
+  margin-top: 0.2rem;
+  color: var(--color-bronce-dorado);
+}
+
+/* PANEL DE FILTROS */
+.catalogo-controles {
+  width: min(1100px, 100%); /* Nunca supera 1100px y en pantallas pequeñas ocupa el 100% disponible */
+  margin: 0 auto 2rem;
+  padding: 1.75rem;
+  border: 1px solid #e7dac7;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #fcf8f2 0%, #f8f2e9 100%);
+  text-align: left;
+  box-shadow: 0 8px 24px rgba(60, 35, 15, 0.06);
+}
+
+.catalogo-controles h3 {
+  margin: 0 0 1.25rem;
+  color: var(--color-cafe-oscuro);
+  font-size: 1.9rem;
+  line-height: 1.2;
+}
+
+.catalogo-panel-filtros {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)); /* 3 columnas iguales; con min 0 ninguna se ensancha por contenido largo */
+  gap: 1rem;
+  align-items: end;
+}
+
+.campo-filtro {
+  margin: 0;
+  max-width: none;
+}
+
+.campo-filtro label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-cafe-oscuro);
+}
+
+.campo-filtro :is(input, select) {
+  width: 100%;
+  min-height: 52px;
+  padding: 0.85rem 1rem;
+  border: 1px solid #d6c7b7;
+  border-radius: 12px;
+  background-color: #fffdf9;
+  font-family: var(--fuente-cuerpo);
+  font-size: 0.96rem;
+  color: var(--color-cafe-oscuro);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  appearance: none;
+}
+
+.campo-filtro :is(input, select)::placeholder {
+  color: #9b8b7b;
+}
+
+.campo-filtro :is(input, select):hover {
+  border-color: #b79f89;
+}
+
+.campo-filtro :is(input, select):focus {
+  outline: none;
+  border-color: #8b6b4f;
+  box-shadow: 0 0 0 4px rgba(139, 107, 79, 0.14);
+  background-color: #ffffff;
+}
+
+.catalogo-acciones {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid #eadfce;
+}
+
+.estado-catalogo {
+  margin: 0;
+  color: #6f6255;
+  text-align: left;
+  flex: 1;
+}
+
+.sin-resultados {
+  max-width: none;
+  margin: 0.9rem 0 0;
+  font-size: 0.96rem;
+  font-weight: 600;
+  color: #8a2f2f;
+}
+
+/* ESTADOS Y ACCIONES DEL CATALOGO */
+.tarjeta.oculto-catalogo {
+  display: none !important;
+}
+
+.boton-secundario {
+  width: auto;
+  min-width: 220px;
+  min-height: 52px;
+  padding: 0.85rem 1.4rem;
+  border: 1px solid var(--color-cafe-oscuro);
+  border-radius: 14px;
+  background-color: #fffaf3;
+  color: var(--color-cafe-oscuro);
+  font-weight: 700;
+  transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease;
+  margin-left: auto;
+}
+
+.boton-secundario:hover {
+  background-color: #f3e8da;
+  box-shadow: 0 8px 18px rgba(60, 35, 15, 0.08);
+}
+
+.boton-secundario:active {
+  transform: translateY(1px); /* Simula que el botón se hunde 1px al pulsarlo */
+}
+
+/* AJUSTES RESPONSIVE */
+/* TABLET GRANDE: HASTA 1024PX */
+@media (max-width: 1024px) {
+  .seccion > ul {
+    max-width: 880px;
+  }
+
+  .seccion > ul > .tarjeta {
+    width: calc(50% - 1.5rem);
+  }
+
+  .catalogo-panel-filtros {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .catalogo-acciones {
+    flex-wrap: wrap;
+  }
+
+}
+
+/* TABLET PEQUENA Y MOVIL GRANDE: HASTA 900PX */
+@media (max-width: 900px) {
+  .seccion > ul {
+    max-width: 680px;
+  }
+
+  .seccion > ul > .tarjeta {
+    width: calc(50% - 1rem);
+    margin: 0.5rem;
+  }
+}
+
+/* TABLET Y MOVIL: HASTA 768PX */
+@media (max-width: 768px) {
+  .seccion > ul {
+    max-width: 520px; /* para que la tarjeta no se haga demasiado ancha */
+  }
+
+  .seccion > ul > .tarjeta {
+    float: none;
+    width: 100%;
+    margin: 0 0 1.25rem 0;
+  }
+
+  .catalogo-controles {
+    padding: 1.2rem;
+  }
+
+  .catalogo-panel-filtros {
+    grid-template-columns: 1fr;
+  }
+
+  .catalogo-acciones {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .estado-catalogo {
+    margin-bottom: 0.2rem;
+  }
+
+  .boton-secundario {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* MOVIL PEQUENO: HASTA 480PX */
+@media (max-width: 480px) {
+  .seccion > ul {
+    margin-top: 2rem;
+  }
+
+}

@@ -1,0 +1,361 @@
+/* TÉCNICA USADA: iv) CSS Grid */
+
+/* ENCABEZADOS Y CONTENEDORES GENERALES */
+.seccion > header {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.seccion > header p {
+  max-width: 640px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+.fondo-video > ul {
+  position: relative;
+  z-index: 2;
+}
+
+.fondo-video > figure {
+  margin: 0;
+}
+
+/* REJILLAS GENERALES DE CONTENIDO */
+.rejilla-proveedores,
+.rejilla-beneficios,
+.rejilla-tuestes,
+.rejilla-procesamiento,
+.rejilla-pasos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rejilla-proveedores,
+.rejilla-beneficios,
+.rejilla-tuestes,
+.rejilla-procesamiento {
+  display: grid;
+  width: min(1100px, 100%);
+  gap: 1rem;
+  margin: 2rem auto 0;
+}
+
+.rejilla-proveedores li,
+.rejilla-beneficios li,
+.rejilla-tuestes li,
+.rejilla-procesamiento li {
+  padding: 1.25rem 1.1rem;
+  border: 1px solid #e7dac7;
+  border-radius: 10px;
+  background-color: var(--color-blanco);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rejilla-proveedores h3,
+.rejilla-beneficios h3,
+.rejilla-tuestes h3,
+.rejilla-procesamiento h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: var(--color-cafe-oscuro);
+}
+
+.rejilla-proveedores p,
+.rejilla-beneficios p,
+.rejilla-tuestes p,
+.rejilla-procesamiento p {
+  max-width: none;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gris);
+  text-align: center;
+}
+
+.rejilla-proveedores {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.rejilla-proveedores li {
+  min-height: 205px;
+  padding-inline: 1.15rem;
+  box-shadow: var(--sombra-suave);
+}
+
+.rejilla-proveedores p {
+  margin-bottom: 0.32rem;
+}
+
+.rejilla-proveedores p:first-of-type {
+  color: var(--color-bronce-dorado);
+  font-weight: 600;
+}
+
+.rejilla-proveedores p:last-child {
+  margin-bottom: 0;
+}
+
+/* GUIA DE PREPARACION */
+.seccion-guia {
+  background-color: #f3f3f3;
+}
+
+.seccion-guia > header {
+  max-width: 700px;
+  margin-bottom: 1.4rem;
+}
+
+.contenido-guia {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: start;
+  gap: 1rem;
+  width: min(1100px, 100%);
+  margin: 0 auto;
+}
+
+.rejilla-pasos {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.rejilla-pasos li {
+  position: relative;
+  min-height: 165px;
+  padding: 1.15rem 1rem 1rem 1.05rem;
+  border: 2px solid #3b3028;
+  border-radius: 10px;
+  background-color: var(--color-blanco);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.rejilla-pasos li > p:first-child {
+  position: absolute;
+  top: -11px;
+  left: -11px;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin: 0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fuente-titulo);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--color-cafe-oscuro);
+  background-color: var(--color-bronce-dorado);
+}
+
+.rejilla-pasos li > h3 {
+  margin: 0 0 0.4rem;
+  font-family: var(--fuente-titulo);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--color-cafe-oscuro);
+}
+
+.rejilla-pasos li > p:last-child {
+  max-width: none;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gris);
+  text-align: center;
+}
+
+.caja-consejos,
+.video-guia {
+  margin: 0;
+  min-height: 165px;
+}
+
+.caja-consejos {
+  grid-column: 1 / 4;
+  display: grid;
+  align-content: center;
+  gap: 0.6rem;
+  padding: 1.05rem 1.1rem;
+  border: 1px solid #d9d3ca;
+  border-radius: 10px;
+  background-color: var(--color-blanco);
+  text-align: center;
+}
+
+.caja-consejos h3 {
+  margin: 0 0 0.6rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--color-cafe-oscuro);
+}
+
+.caja-consejos ul {
+  display: grid;
+  gap: 0.42rem;
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+.caja-consejos li {
+  position: relative;
+  padding-left: 0.82rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--color-gris);
+  text-align: left;
+}
+
+.caja-consejos li::before {
+  content: "";
+  position: absolute;
+  top: 0.43rem;
+  left: 0;
+  width: 0.2rem;
+  height: 0.2rem;
+  border-radius: 50%;
+  background-color: var(--color-bronce-dorado);
+}
+
+.video-guia {
+  grid-column: 4 / 7;
+  height: 198px;
+  overflow: hidden;
+  border: 1px solid #d9d3ca;
+  border-radius: 10px;
+  box-shadow: var(--sombra-suave);
+}
+
+.video-guia :is(video, img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* REJILLAS TEMATICAS */
+.rejilla-beneficios {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rejilla-beneficios li {
+  min-height: 165px;
+  padding-inline: 1.05rem;
+  border-radius: 8px;
+}
+
+.rejilla-tuestes {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rejilla-tuestes li {
+  min-height: 165px;
+  box-shadow: var(--sombra-suave);
+}
+
+.rejilla-procesamiento {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.rejilla-procesamiento li {
+  min-height: 185px;
+}
+
+.rejilla-procesamiento p {
+  margin-bottom: 0.45rem;
+}
+
+.rejilla-procesamiento p:first-of-type {
+  color: var(--color-bronce-dorado);
+  font-weight: 700;
+}
+
+.rejilla-procesamiento p:last-child {
+  margin-bottom: 0;
+}
+
+/* AJUSTES RESPONSIVE */
+/* TABLET GRANDE: HASTA 1024PX */
+@media (max-width: 1024px) {
+  .rejilla-proveedores {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .rejilla-beneficios,
+  .rejilla-procesamiento,
+  .rejilla-pasos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rejilla-procesamiento li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
+/* TABLET PEQUENA Y MOVIL GRANDE: HASTA 900PX */
+@media (max-width: 900px) {
+  .rejilla-proveedores,
+  .rejilla-tuestes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rejilla-tuestes li:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+
+  .contenido-guia {
+    grid-template-columns: 1fr;
+  }
+
+  .rejilla-pasos,
+  .caja-consejos,
+  .video-guia {
+    grid-column: 1 / 2;
+  }
+
+  .video-guia {
+    height: 210px;
+  }
+}
+
+/* TABLET Y MOVIL: HASTA 768PX */
+@media (max-width: 768px) {
+  .rejilla-beneficios,
+  .rejilla-tuestes,
+  .rejilla-procesamiento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* MOVIL: HASTA 600PX */
+@media (max-width: 600px) {
+  .rejilla-pasos,
+  .rejilla-proveedores,
+  .rejilla-beneficios,
+  .rejilla-tuestes,
+  .rejilla-procesamiento {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion > header p {
+    font-size: 0.88rem;
+  }
+
+  .video-guia {
+    height: 180px;
+  }
+}

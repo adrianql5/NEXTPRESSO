@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Metadatos SEO, identidad de la página y recursos de estilo -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Adrián Quiroga & Miguel Sandar">
+    <meta name="description"
+        content="Nextpresso: cafés de especialidad, cafetería, obrador y tienda. Descubre nuestros orígenes, productos y cultura cafetera.">
+    <meta name="keywords"
+        content="cafe de especialidad, cafeteria, obrador, tienda de cafe, cafes de origen, cafetera moka, Nextpresso">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nextpresso | Cafés de especialidad, cafetería y obrador">
+    <meta property="og:description"
+        content="Cafés de especialidad, cafetería, obrador y tienda en un mismo espacio. Explora productos, orígenes y guías de café.">
+    <title>Nextpresso | Cafés de especialidad, cafetería y obrador</title>
+    <link rel="icon" type="image/x-icon" href="./resources/images/favicon.png">
+
+    <!-- Estilos globales compartidos por toda la web -->
+    <link rel="stylesheet" href="./css/global.css">
+    <!-- Estilos específicos de la portada -->
+    <link rel="stylesheet" href="./css/index.css">
+</head>
+
+<body>
+    <!-- Cabecera con marca y navegación principal -->
+    <header>
+        <nav class="nav-principal">
+            <p><a href="index.html">NEXTPRESSO</a></p>
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="mundoCafe.html">El Mundo del Café</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección principal de bienvenida -->
+    <section class="seccion-hero">
+        <figure>
+            <video autoplay muted loop width="1920" height="1080">
+                <source src="./resources/videos/VideoPaginaPrincipal.mp4" type="video/mp4">
+                Tu navegador no soporta el elemento de video.
+            </video>
+        </figure>
+        <header>
+            <h1>NEXTPRESSO</h1>
+            <p>CAFÉS DE ESPECIALIDAD · CAFETERÍA · OBRADOR</p>
+        </header>
+    </section>
+
+    <!-- Sección de productos destacados cargados con JS -->
+    <section class="seccion">
+        <header>
+            <h2>Catálogo</h2>
+            <p>Cafés de especialidad tostados artesanalmente y cafeteras italianas exclusivas.</p>
+        </header>
+
+        <div class="bloque-catalogo">
+            <h3>Nuestros Cafés de Especialidad</h3>
+            <p id="estado-productos-inicio-cafe" class="estado-carga-inicio" aria-live="polite">
+                Preparando cafés destacados...
+            </p>
+            <ul id="inicio-productos-cafe"></ul>
+        </div>
+
+        <div class="bloque-catalogo">
+            <h3>Cafeteras Italianas Nextpresso</h3>
+            <p>Cafeteras Moka clásicas, customizadas con nuestro branding.</p>
+            <p id="estado-productos-inicio-cafetera" class="estado-carga-inicio" aria-live="polite">
+                Preparando cafeteras destacadas...
+            </p>
+            <ul id="inicio-productos-cafetera"></ul>
+        </div>
+
+        <a href="catalogo.html" class="boton">Ver Catálogo Completo</a>
+        <p class="nota-seccion">Cafeteras disponibles en tienda física</p>
+    </section>
+
+    <!-- Sección sobre la propuesta de valor -->
+    <section class="seccion fondo-beige">
+        <header>
+            <h2>Nuestra Propuesta</h2>
+            <p>Cafetería, obrador y tienda: la experiencia completa del café de especialidad.</p>
+        </header>
+        <ul>
+            <li>
+                <h3>Cafetería</h3>
+                <p>Ven a disfrutar de un café preparado por nuestros baristas.</p>
+                <address>Calle del Café 123, Madrid</address>
+            </li>
+            <li>
+                <h3>Obrador Propio</h3>
+                <p>Tostamos el café en nuestro obrador, en el mismo local que la cafetería.</p>
+                <address>Polígono del Café 12/23, Madrid</address>
+            </li>
+            <li>
+                <h3>Tienda de Café</h3>
+                <p>Llévate a casa nuestros cafés recién tostados.</p>
+                <address>Calle del Café 123, Madrid</address>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Sección de acceso al contenido divulgativo -->
+    <section class="seccion fondo-cafe">
+        <header>
+            <h2>Descubre el Mundo del Café</h2>
+            <p>Conoce los orígenes de nuestro café, sus beneficios y aprende a preparar el espresso perfecto.</p>
+        </header>
+        <a href="mundoCafe.html" class="boton">Explorar el Mundo del Café</a>
+    </section>
+
+    <footer>
+        <!-- Sección de identidad de marca en el pie -->
+        <section>
+            <h4>NEXTPRESSO</h4>
+            <p>Cafetería, obrador y tienda de café de especialidad.</p>
+            <p>Desde 2018.</p>
+        </section>
+
+        <!-- Sección de enlaces internos del pie -->
+        <nav>
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="mundoCafe.html">El Mundo del Café</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Sección de visita y redes sociales -->
+        <section>
+            <h4>Visítanos</h4>
+            <address>
+                Calle del Café 123, Madrid<br>
+                Polígono del Café 45/13, Madrid
+            </address>
+            <ul>
+                <li><a href="https://www.instagram.com/" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.336 3.608 1.311.975.975 1.249 2.242 1.311 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.336 2.633-1.311 3.608-.975.975-2.242 1.249-3.608 1.311C15.584 21.988 15.204 22 12 22s-3.584-.012-4.85-.07c-1.366-.062-2.633-.336-3.608-1.311-.975-.975-1.249-2.242-1.311-3.608C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.062-1.366.336-2.633 1.311-3.608C4.519 2.499 5.786 2.225 7.152 2.163 8.418 2.105 8.798 2.163 12 2.163zm0-2.163C8.741 0 8.332.014 7.052.072 5.197.157 3.355.673 2.014 2.014.673 3.355.157 5.197.072 7.052.014 8.332 0 8.741 0 12c0 3.259.014 3.668.072 4.948.085 1.855.601 3.697 1.942 5.038 1.341 1.341 3.183 1.857 5.038 1.942C8.332 23.986 8.741 24 12 24s3.668-.014 4.948-.072c1.855-.085 3.697-.601 5.038-1.942 1.341-1.341 1.857-3.183 1.942-5.038.058-1.28.072-1.689.072-4.948 0-3.259-.014-3.668-.072-4.948-.085-1.855-.601-3.697-1.942-5.038C20.645.673 18.803.157 16.948.072 15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg>
+                    </a></li>
+                <li><a href="https://www.facebook.com/" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+                        </svg>
+                    </a></li>
+            </ul>
+        </section>
+
+        <div>
+            <hr>
+        </div>
+        <p>&copy; 2026 Nextpresso. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Librería base para efectos y animaciones -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <!-- Comportamiento global de navegación y scroll -->
+    <script src="./js/global.js"></script>
+    <!-- Carga dinámica de productos de portada -->
+    <script src="./js/productos.js"></script>
+</body>
+
+</html>

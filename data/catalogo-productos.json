@@ -1,0 +1,125 @@
+{
+  "ultimaActualizacion": "24/03/2026",
+  "productos": [
+    {
+      "tipo": "cafe",
+      "origen": "Colombia",
+      "etiqueta": "COLOMBIA",
+      "nombre": "Sierra Nevada",
+      "descripcion": "Notas de chocolate negro, caramelo y frutas rojas. Un café equilibrado con cuerpo medio y acidez brillante.",
+      "detalle": "Tueste medio · Proceso lavado · 1.800 msnm",
+      "imagen": "./resources/images/CafeSierraNevada.png",
+      "alt": "Café Sierra Nevada de Colombia"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Etiopía",
+      "etiqueta": "ETIOPÍA",
+      "nombre": "Yirgacheffe",
+      "descripcion": "Notas florales intensas de jazmín, cítricos vibrantes y té Earl Grey. Acidez elegante y cuerpo ligero.",
+      "detalle": "Tueste medio · Proceso natural · 1.900 msnm",
+      "imagen": "./resources/images/CafeYirgacheffe.png",
+      "alt": "Café Yirgacheffe de Etiopía"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Guatemala",
+      "etiqueta": "GUATEMALA",
+      "nombre": "Antigua",
+      "descripcion": "Notas de nuez tostada, especias dulces y cacao puro. Cuerpo completo con regusto ahumado.",
+      "detalle": "Tueste medio · Proceso lavado · 1.500 msnm",
+      "imagen": "./resources/images/CafeAntigua.png",
+      "alt": "Café Antigua de Guatemala"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Brasil",
+      "etiqueta": "BRASIL",
+      "nombre": "Santos Premium",
+      "descripcion": "Notas de avellana, chocolate con leche y dulce de leche. Bajo en acidez y con cuerpo cremoso.",
+      "detalle": "Tueste medio · Secado al sol · 1.100 msnm",
+      "imagen": "./resources/images/CafeSantosPremium.png",
+      "alt": "Café Santos Premium de Brasil"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Kenia",
+      "etiqueta": "KENIA",
+      "nombre": "Nyeri AA",
+      "descripcion": "Notas de grosella negra, pomelo y vino tinto. Acidez intensa y compleja con final prolongado.",
+      "detalle": "Tueste ligero · Proceso lavado · 1.800 msnm",
+      "imagen": "./resources/images/CafeNyeriAA.png",
+      "alt": "Café Nyeri AA de Kenia"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Costa Rica",
+      "etiqueta": "COSTA RICA",
+      "nombre": "Tarrazu",
+      "descripcion": "Notas de vino tinto, moras silvestres y especias dulces. Cuerpo aterciopelado con acidez suave.",
+      "detalle": "Tueste medio · Honey process · 1.700 msnm",
+      "imagen": "./resources/images/CafeTarrazu.png",
+      "alt": "Café Tarrazu de Costa Rica"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Uganda",
+      "etiqueta": "UGANDA",
+      "nombre": "Bugisu",
+      "descripcion": "Notas de vino tinto, moras silvestres y especias dulces. Cuerpo aterciopelado con acidez suave.",
+      "detalle": "Tueste medio · Proceso natural · 1.700 msnm",
+      "imagen": "./resources/images/CafeBugisu.png",
+      "alt": "Café Bugisu de Uganda"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Colombia",
+      "etiqueta": "COLOMBIA",
+      "nombre": "Eje Cafetero",
+      "descripcion": "Notas de panela, naranja y chocolate negro. Acidez cítrica equilibrada con cuerpo sedoso.",
+      "detalle": "Tueste medio · Honey process · 1.650 msnm",
+      "imagen": "./resources/images/CafeEjeCafetero.png",
+      "alt": "Café Eje Cafetero de Colombia"
+    },
+    {
+      "tipo": "cafe",
+      "origen": "Japón",
+      "etiqueta": "JAPÓN",
+      "nombre": "Tokin",
+      "descripcion": "Notas de vino tinto, moras silvestres y especias dulces. Cuerpo aterciopelado con acidez suave.",
+      "detalle": "Tueste ligero · Proceso lavado · 850 msnm",
+      "imagen": "./resources/images/CafeTokin.png",
+      "alt": "Café Tokin de Japón"
+    },
+    {
+      "tipo": "cafetera",
+      "origen": "Italia",
+      "etiqueta": "PEQUEÑA",
+      "nombre": "Moka 3 Tazas",
+      "descripcion": "Ideal para 1-2 personas. Diseño Nextpresso exclusivo.",
+      "detalle": "Aluminio italiano · 150ml",
+      "imagen": "./resources/images/CafeteraPequeña.png",
+      "alt": "Cafetera Moka 3 Tazas"
+    },
+    {
+      "tipo": "cafetera",
+      "origen": "Italia",
+      "etiqueta": "MEDIANA",
+      "nombre": "Moka 6 Tazas",
+      "descripcion": "El tamaño más popular. Logo Nextpresso grabado.",
+      "detalle": "Aluminio italiano · 300ml",
+      "imagen": "./resources/images/CafeteraMediana.png",
+      "alt": "Cafetera Moka 6 Tazas"
+    },
+    {
+      "tipo": "cafetera",
+      "origen": "Italia",
+      "etiqueta": "GRANDE",
+      "nombre": "Moka 9 Tazas",
+      "descripcion": "Para familias o reuniones. Máxima capacidad.",
+      "detalle": "Aluminio italiano · 600ml",
+      "imagen": "./resources/images/CafeteraGrande.png",
+      "alt": "Cafetera Moka 9 Tazas"
+    }
+  ]
+}

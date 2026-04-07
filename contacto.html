@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Metadatos SEO, identidad de la página y recursos de estilo -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Adrián Quiroga & Miguel Sandar">
+    <meta name="description"
+        content="Página de contacto de Nextpresso. Encuentra teléfono, correo, dirección y formulario para escribirnos.">
+    <meta name="keywords"
+        content="contacto cafeteria, contacto Nextpresso, cafe de especialidad Madrid, formulario de contacto">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto | Nextpresso">
+    <meta property="og:description"
+        content="Habla con Nextpresso a través del formulario, el correo o el teléfono.">
+    <title>Contacto | Nextpresso</title>
+    <link rel="icon" type="image/x-icon" href="./resources/images/favicon.png">
+
+    <!-- Estilos globales compartidos por toda la web -->
+    <link rel="stylesheet" href="./css/global.css">
+    <!-- Estilos específicos de la página de contacto -->
+    <link rel="stylesheet" href="./css/contacto.css">
+</head>
+
+<body>
+    <!-- Cabecera con marca y navegación principal -->
+    <header>
+        <nav class="nav-secundario">
+            <p><a href="index.html">NEXTPRESSO</a></p>
+            <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="mundoCafe.html">El Mundo del Café</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección de título de la página -->
+    <section class="seccion-titulo">
+        <header>
+            <h1>Contacto</h1>
+            <p>¿Tienes alguna pregunta? Estamos aquí para ayudarte.</p>
+        </header>
+    </section>
+
+    <!-- Datos de contacto y formulario -->
+    <section class="seccion fondo-blanco">
+        <!-- Sección de distribución en columnas -->
+        <section class="layout-columnas">
+            <!-- Sección de información de contacto -->
+            <section>
+                <figure class="logo-contacto">
+                    <img src="./resources/images/Contacto.png" alt="Logo Nextpresso">
+                </figure>
+                <h2>Información de Contacto</h2>
+
+                <!-- Sección de datos rápidos de contacto -->
+                <section class="detalles-contacto">
+                    <h3>Dirección</h3>
+                    <address>Calle del Café 123, Madrid</address>
+
+                    <h3>Teléfono</h3>
+                    <p><a href="tel:+34987654321">+34 987 654 321</a></p>
+
+                    <h3>Email</h3>
+                    <p><a href="mailto:hola@nextpresso.es">hola@nextpresso.es</a></p>
+
+                    <h3>Horario</h3>
+                    <p>Lun-Vie: 9:00-18:00</p>
+                </section>
+            </section>
+
+            <!-- Formulario con validación en JS -->
+            <section class="contenedor-formulario">
+                <h2>Envíanos un mensaje</h2>
+                <form action="#" method="post" id="formulario-contacto" novalidate>
+                    <p class="campo-formulario">
+                        <label for="nombre">Nombre *</label>
+                        <input type="text" id="nombre" name="nombre" required aria-describedby="error-nombre">
+                        <small class="mensaje-campo" id="error-nombre" aria-live="polite"></small>
+                    </p>
+
+                    <p class="campo-formulario">
+                        <label for="email">Correo *</label>
+                        <input type="email" id="email" name="email" required aria-describedby="error-email">
+                        <small class="mensaje-campo" id="error-email" aria-live="polite"></small>
+                    </p>
+
+                    <p class="campo-formulario">
+                        <label for="asunto">Asunto *</label>
+                        <input type="text" id="asunto" name="asunto" required aria-describedby="error-asunto">
+                        <small class="mensaje-campo" id="error-asunto" aria-live="polite"></small>
+                    </p>
+
+                    <p class="campo-formulario">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="6" required
+                            aria-describedby="error-mensaje"></textarea>
+                        <small class="mensaje-campo" id="error-mensaje" aria-live="polite"></small>
+                    </p>
+
+                    <p>
+                        <button type="submit" class="boton">Enviar Mensaje</button>
+                    </p>
+
+                    <p id="formulario-exito" class="mensaje-exito-formulario" aria-live="polite" hidden></p>
+                </form>
+            </section>
+        </section>
+    </section>
+
+    <footer>
+        <!-- Sección de identidad de marca en el pie -->
+        <section>
+            <h4>NEXTPRESSO</h4>
+            <p>Cafetería, obrador y tienda de café de especialidad.</p>
+            <p>Desde 2018.</p>
+        </section>
+
+        <!-- Sección de enlaces internos del pie -->
+        <nav>
+            <h4>Navegación</h4>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="catalogo.html">Catálogo</a></li>
+                <li><a href="mundoCafe.html">El Mundo del Café</a></li>
+                <li><a href="nosotros.html">Sobre Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+
+        <!-- Sección de visita y redes sociales -->
+        <section>
+            <h4>Visítanos</h4>
+            <address>
+                Calle del Café 123, Madrid<br>
+                Polígono del Café 1223, Madrid
+            </address>
+            <ul>
+                <li><a href="https://www.instagram.com/" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.336 3.608 1.311.975.975 1.249 2.242 1.311 3.608.058 1.266.07 1.646.07 4.85s-.012 3.584-.07 4.85c-.062 1.366-.336 2.633-1.311 3.608-.975.975-2.242 1.249-3.608 1.311C15.584 21.988 15.204 22 12 22s-3.584-.012-4.85-.07c-1.366-.062-2.633-.336-3.608-1.311-.975-.975-1.249-2.242-1.311-3.608C2.175 15.584 2.163 15.204 2.163 12s.012-3.584.07-4.85c.062-1.366.336-2.633 1.311-3.608C4.519 2.499 5.786 2.225 7.152 2.163 8.418 2.105 8.798 2.163 12 2.163zm0-2.163C8.741 0 8.332.014 7.052.072 5.197.157 3.355.673 2.014 2.014.673 3.355.157 5.197.072 7.052.014 8.332 0 8.741 0 12c0 3.259.014 3.668.072 4.948.085 1.855.601 3.697 1.942 5.038 1.341 1.341 3.183 1.857 5.038 1.942C8.332 23.986 8.741 24 12 24s3.668-.014 4.948-.072c1.855-.085 3.697-.601 5.038-1.942 1.341-1.341 1.857-3.183 1.942-5.038.058-1.28.072-1.689.072-4.948 0-3.259-.014-3.668-.072-4.948-.085-1.855-.601-3.697-1.942-5.038C20.645.673 18.803.157 16.948.072 15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                        </svg>
+                    </a></li>
+                <li><a href="https://www.facebook.com/" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.313 0 2.686.236 2.686.236v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.267h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z" />
+                        </svg>
+                    </a></li>
+            </ul>
+        </section>
+
+        <div>
+            <hr>
+        </div>
+        <p>&copy; 2026 Nextpresso. Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Librería base para efectos y animaciones -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+    <!-- Comportamiento global de navegación y scroll -->
+    <script src="./js/global.js"></script>
+    <!-- Validación del formulario de contacto -->
+    <script src="./js/formulario.js"></script>
+</body>
+
+</html>

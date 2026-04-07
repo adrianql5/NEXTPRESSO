@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inicio>
+  <productos tipo="cafe">
+    <producto>
+      <etiqueta>COLOMBIA</etiqueta>
+      <nombre>Sierra Nevada</nombre>
+      <descripcion>Notas de chocolate negro, caramelo y frutas rojas. Un café equilibrado con cuerpo medio y acidez brillante.</descripcion>
+      <detalle>Tueste medio · Proceso lavado</detalle>
+      <imagen>./resources/images/CafeSierraNevada.png</imagen>
+      <alt>Café Sierra Nevada de Colombia</alt>
+    </producto>
+    <producto>
+      <etiqueta>ETIOPÍA</etiqueta>
+      <nombre>Yirgacheffe</nombre>
+      <descripcion>Notas florales intensas de jazmín, cítricos vibrantes y té Earl Grey. Acidez elegante y cuerpo ligero.</descripcion>
+      <detalle>Tueste ligero · Proceso natural</detalle>
+      <imagen>./resources/images/CafeYirgacheffe.png</imagen>
+      <alt>Café Yirgacheffe de Etiopía</alt>
+    </producto>
+    <producto>
+      <etiqueta>GUATEMALA</etiqueta>
+      <nombre>Antigua</nombre>
+      <descripcion>Notas de nuez tostada, especias dulces y cacao puro. Cuerpo completo con regusto ahumado.</descripcion>
+      <detalle>Tueste medio · Proceso lavado</detalle>
+      <imagen>./resources/images/CafeAntigua.png</imagen>
+      <alt>Café Antigua de Guatemala</alt>
+    </producto>
+  </productos>
+  <productos tipo="cafetera">
+    <producto>
+      <etiqueta>PEQUEÑA</etiqueta>
+      <nombre>Moka 3 Tazas</nombre>
+      <descripcion>Ideal para 1-2 personas. Diseño Nextpresso exclusivo.</descripcion>
+      <detalle>Aluminio Italiano · 150ml</detalle>
+      <imagen>./resources/images/CafeteraPequeña.png</imagen>
+      <alt>Cafetera Moka 3 Tazas</alt>
+    </producto>
+    <producto>
+      <etiqueta>MEDIANA</etiqueta>
+      <nombre>Moka 6 Tazas</nombre>
+      <descripcion>El tamaño más popular. Logo Nextpresso grabado.</descripcion>
+      <detalle>Aluminio Italiano · 300ml</detalle>
+      <imagen>./resources/images/CafeteraMediana.png</imagen>
+      <alt>Cafetera Moka 6 Tazas</alt>
+    </producto>
+    <producto>
+      <etiqueta>GRANDE</etiqueta>
+      <nombre>Moka 9 Tazas</nombre>
+      <descripcion>Para familias o reuniones. Máxima capacidad.</descripcion>
+      <detalle>Aluminio Italiano · 600ml</detalle>
+      <imagen>./resources/images/CafeteraGrande.png</imagen>
+      <alt>Cafetera Moka 9 Tazas</alt>
+    </producto>
+  </productos>
+</inicio>
